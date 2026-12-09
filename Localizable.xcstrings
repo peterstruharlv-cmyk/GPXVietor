@@ -1,0 +1,146 @@
+{
+  "sourceLanguage" : "sk",
+  "strings" : {
+    "Mapa" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mapa"
+          }
+        }
+      }
+    },
+    "Graf" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graf"
+          }
+        }
+      }
+    },
+    "SĂşhrn" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SĂşhrn"
+          }
+        }
+      }
+    },
+    "ÄŚelnĂ˝" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ÄŚelnĂ˝"
+          }
+        }
+      }
+    },
+    "BoÄŤnĂ˝" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "BoÄŤnĂ˝"
+          }
+        }
+      }
+    },
+    "ZadnĂ˝" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZadnĂ˝"
+          }
+        }
+      }
+    },
+    "NaÄŤĂ­taĹĄ GPX" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NaÄŤĂ­taĹĄ GPX"
+          }
+        }
+      }
+    },
+    "UkĂˇĹľkovĂˇ trasa" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "UkĂˇĹľkovĂˇ trasa"
+          }
+        }
+      }
+    },
+    "Ĺ tart a rĂ˝chlosĹĄ" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ĺ tart a rĂ˝chlosĹĄ"
+          }
+        }
+      }
+    },
+    "PriemernĂ˝ vietor" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PriemernĂ˝ vietor"
+          }
+        }
+      }
+    },
+    "ÄŚelnĂ˝ vietor" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ÄŚelnĂ˝ vietor"
+          }
+        }
+      }
+    },
+    "ZadnĂ˝ vietor" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZadnĂ˝ vietor"
+          }
+        }
+      }
+    },
+    "Max. pravdepodobnosĹĄ daĹľÄŹa" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Max. pravdepodobnosĹĄ daĹľÄŹa"
+          }
+        }
+      }
+    },
+    "VĂ˝ĹˇkovĂ˝ profil" : {
+      "localizations" : {
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VĂ˝ĹˇkovĂ˝ profil"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
